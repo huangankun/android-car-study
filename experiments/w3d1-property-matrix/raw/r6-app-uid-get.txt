@@ -1,0 +1,1 @@
+Property:0x15600503, status: 0, timestamp: 45293037854, zone: 0x31, floatValues: [16.0], int32Values: [], int64Values: [], bytes: [], string: 

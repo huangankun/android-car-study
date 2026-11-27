@@ -50,6 +50,38 @@
 │   ├── w2d5/
 │   │   ├── inject-timeline.txt
 │   │   └── logcat-property-chain.txt
+│   ├── w3d1-app-permission/
+│   │   ├── app/
+│   │   │   ├── src/
+│   │   │   │   └── com/
+│   │   │   │       └── example/
+│   │   │   │           └── carprobe/
+│   │   │   │               └── Probe.java
+│   │   │   └── AndroidManifest.xml
+│   │   ├── raw/
+│   │   │   └── app-logcat.txt
+│   │   ├── android.car.jar
+│   │   └── build.sh
+│   ├── w3d1-property-matrix/
+│   │   ├── raw/
+│   │   │   ├── propconfig.txt
+│   │   │   ├── props.json
+│   │   │   ├── r1-readonly-read-ok.txt
+│   │   │   ├── r3-readonly.txt
+│   │   │   ├── r4-unknown-prop.txt
+│   │   │   ├── r4b-unknown-11400100.txt
+│   │   │   ├── r4c-prop-zero.txt
+│   │   │   ├── r4d-unknown-1540000a.txt
+│   │   │   ├── r5-unknownvendor-read.txt
+│   │   │   ├── r5-vendor-read.txt
+│   │   │   ├── r5-vendor-write.txt
+│   │   │   ├── r5-writeonly-read.txt
+│   │   │   ├── r6-app-uid-get.txt
+│   │   │   ├── r6-app-uid-set.txt
+│   │   │   ├── r6-app-uid-vehicle-speed.txt
+│   │   │   └── status-scan.txt
+│   │   ├── commands.txt
+│   │   └── matrix.md
 │   └── README.md
 ├── notes/
 │   ├── dumpsys/
@@ -93,6 +125,21 @@
 │   │   ├── README.md
 │   │   ├── 概念辨析.md
 │   │   └── 示例App-读车速.md
+│   ├── w3d1/
+│   │   ├── src/
+│   │   │   ├── BinderHelper-r83.java
+│   │   │   ├── CarPropertyManager-android-13.0.0_r83.java
+│   │   │   ├── CarPropertyManager-android13-release.java
+│   │   │   ├── CarPropertyService-android13-release.java
+│   │   │   ├── CarPropertyService-r83.java
+│   │   │   ├── CarServiceImpl-r83.java
+│   │   │   ├── CarShellCommand-android-13.0.0_r83.java
+│   │   │   ├── CarShellCommand-android13-release.java
+│   │   │   ├── ICarImpl-r83.java
+│   │   │   ├── PropertyHalService-r83.java
+│   │   │   ├── README.md
+│   │   │   └── VehicleHal-r83.java
+│   │   └── README.md
 │   ├── README.md
 │   ├── w1d1-环境搭建-stepper.md
 │   ├── w1d2-dumpsys十连-stepper.md
@@ -108,7 +155,8 @@
 │   ├── w2d4-三层异步辨析.md
 │   ├── w2d4-黄金链路App侧-stepper.md
 │   ├── w2d5-logcat追踪-stepper.md
-│   └── w2d7-两周检查点复盘.md
+│   ├── w2d7-两周检查点复盘.md
+│   └── w3d1-属性行为矩阵-stepper.md
 ├── scripts/
 │   ├── README.md
 │   └── check_readme.py
@@ -122,7 +170,7 @@
 
 > 目录树由 `scripts/check_readme.py --fix` 自动生成，手改无效。
 
-## 当前进度（12/28）
+## 当前进度（13/28）
 
 - [x] **W1D1** 环境搭建（cmdline-tools + arm64 模拟器 + AVD boot）
 - [x] **W1D2** dumpsys 十连（10 条系统服务 dump，含逐段讲解）
@@ -167,6 +215,7 @@
 - 2026-11-18：W2D5 修正（`get` 也触发 `mSyncGetSetPropertyOpCount`——真机复验 + android14-release 源码；原文误称 get 不触发）
 - 2026-11-19：W2D7 两周检查点复盘（补做）+ 排期口径改为「按阶段目标、不锁报到日」；CarLauncher 整条线降级
 - 2026-11-22：W2D7 复盘去掉「3 道自测题」模板，改为三个待拍板；排期二次校准（A 段 11-22 当天收，W3 从 11-24 起，让开 11-23/11-25 两个求职关键日）
+- 2026-11-27：W3D1 属性行为矩阵（16 行 × 归因到层，含真 App 权限探针 APK）；源码对齐 android-13.0.0_r83；W2D7 复盘收口，首发渠道定为公众号
 
 ## License
 

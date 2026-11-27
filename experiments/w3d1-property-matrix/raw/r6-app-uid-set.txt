@@ -1,0 +1,1 @@
+Property(0x15600503) is set to 20.0 successfully

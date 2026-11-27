@@ -1,0 +1,32 @@
+# W3D1 属性行为矩阵 · 原始命令清单（2026-11-24 实测）
+A=~/Library/Android/sdk/platform-tools/adb
+# 环境
+$A devices; $A shell getprop ro.build.version.release; $A shell getprop ro.build.type; $A root
+# 属性清单（178 条）+ 状态扫描
+$A shell cmd car_service get-carpropertyconfig > raw/propconfig.txt
+# R1 可写+有区（HVAC_TEMPERATURE_SET 0x15600503 / areaId 0x31，float 16~32℃）
+$A shell cmd car_service get-property-value 0x15600503 0x31
+$A shell cmd car_service set-property-value 0x15600503 0x31 22.5      # 成功
+$A shell cmd car_service get-property-value 0x15600503 0x31          # 读回 22.5
+$A shell cmd car_service set-property-value 0x15600503 0x31 16.0     # 恢复原值
+# R2 非法 areaId
+$A shell cmd car_service set-property-value 0x15600503 0x99 22.5      # ServiceSpecificException (code 2)
+# R2b 错误 areaId 类型（全局属性给了 area 0）
+$A shell cmd car_service set-property-value 0x15400500 0 22.5        # Property area type is inconsistent with given area ID: 0
+$A shell cmd car_service set-property-value 0x15400500 0x75 3        # 正确：FAN_SPEED 区 0x75，int 1~7
+# R3 只读属性（GEAR_SELECTION 0x11400400 access:0x1）
+$A shell cmd car_service set-property-value 0x11400400 0 8           # (code 4) ACCESS_DENIED 来自 VHAL
+# R4 不存在的 propId（三种形态）
+$A shell cmd car_service set-property-value 0x1a0000ff 0 1           # Property area type is inconsistent with given area ID: 0
+$A shell cmd car_service set-property-value 0x11400100 0 8           # 打到 VHAL：(code 2)
+$A shell cmd car_service get-property-value  0x1540000a 0            # Can not get property value ...
+# R5 声明但不可用 / 权限组 / 只写
+$A shell cmd car_service get-property-value 0x15400b80 0x1           # 只写属性读：Can not get property value
+$A shell cmd car_service get-property-value 0x11e00c00 0             # vendor 组读：Can not get property value
+$A shell cmd car_service set-property-value 0x11e00c00 0 1           # vendor 组写：Unsupported property type
+$A shell cmd dumpsys car_service --services car_property_service | grep -i status   # 无 status 输出
+# R6 App 侧（非 shell uid）调用
+$A shell su 10200 id
+$A shell su 10200 cmd car_service get-property-value 0x15600503 0x31  # 竟然成功（异常待解释）
+$A shell su 10200 cmd car_service get-property-value 0x11600207 0     # PERF_VEHICLE_SPEED 也成功（异常待解释）
+$A shell su 10000 dumpsys car_service --services car_property_service  # Permission Denial: DUMP

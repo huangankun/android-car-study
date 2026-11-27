@@ -1,0 +1,9 @@
+--------- beginning of main
+11-27 11:48:09.001  3850  3850 I CARPROBE: =START= uid=1010204 pkg=com.example.carprobe
+11-27 11:48:09.006  3850  3887 I CARPROBE: createCar OK, connected=true
+11-27 11:48:09.007  3850  3887 I CARPROBE: getCarManager OK, pm=android.car.hardware.property.CarPropertyManager@675ff8
+11-27 11:48:09.008  3850  3887 E CARPROBE: GET temp DENIED java.lang.SecurityException: requires android.car.permission.CONTROL_CAR_CLIMATE
+11-27 11:48:09.008  3850  3887 E CARPROBE: SET temp DENIED java.lang.SecurityException: requires android.car.permission.CONTROL_CAR_CLIMATE
+11-27 11:48:09.009  3850  3887 E CARPROBE: GET seatmem DENIED java.lang.SecurityException: Platform does not have permission to read value for property Id: 0x15400b80
+11-27 11:48:09.009  3850  3887 E CARPROBE: GET speed DENIED java.lang.SecurityException: requires android.car.permission.CAR_SPEED
+11-27 11:48:09.016  3850  3887 I CARPROBE: =END=

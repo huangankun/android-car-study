@@ -14,3 +14,7 @@ experiments/**/out/
 video/
 shizuku-video/
 articles/
+
+# W3D1 探针 APK 构建产物与设备拉取的 dex jar
+experiments/w3d1-app-permission/out/
+experiments/w3d1-app-permission/android.car.jar

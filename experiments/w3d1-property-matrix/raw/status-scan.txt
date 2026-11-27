@@ -1,0 +1,179 @@
+# 178 条属性逐条 get-property-value（首区）状态扫描 · 2026-11-24
+0x11100100	INFO_VIN	access=0x1	area=0x0	Property:0x11100100, status: 0, timestamp: 1617426166, zone: 0x0, floatValues: [], int32Values: [], int64Values: [], bytes: [], string: 1GCARVIN123456789
+0x11100101	INFO_MAKE	access=0x1	area=0x0	Property:0x11100101, status: 0, timestamp: 1617426625, zone: 0x0, floatValues: [], int32Values: [], int64Values: [], bytes: [], string: Toy Vehicle
+0x11100102	INFO_MODEL	access=0x1	area=0x0	Property:0x11100102, status: 0, timestamp: 1617426958, zone: 0x0, floatValues: [], int32Values: [], int64Values: [], bytes: [], string: Speedy Model
+0x11100f21	POWER_POLICY_REQ	access=0x1	area=0x0	Can not get property value for property: 286265121 // 0x11100f21 in areaId: 0 // 0x0.
+0x11100f22	POWER_POLICY_GROUP_REQ	access=0x1	area=0x0	Can not get property value for property: 286265122 // 0x11100f22 in areaId: 0 // 0x0.
+0x11100f23	CURRENT_POWER_POLICY	access=0x3	area=0x0	Property:0x11100f23, status: 0, timestamp: 13595756297, zone: 0x0, floatValues: [], int32Values: [], int64Values: [], bytes: [], string: system_power_policy_all_on
+0x11200308	FUEL_DOOR_OPEN	access=0x3	area=0x0	Property:0x11200308, status: 0, timestamp: 1617475708, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x1120030a	EV_CHARGE_PORT_OPEN	access=0x3	area=0x0	Property:0x1120030a, status: 0, timestamp: 1617478291, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x1120030b	EV_CHARGE_PORT_CONNECTED	access=0x1	area=0x0	Property:0x1120030b, status: 0, timestamp: 1617479000, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x11200402	PARKING_BRAKE_ON	access=0x1	area=0x0	Property:0x11200402, status: 0, timestamp: 1617487500, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11200403	PARKING_BRAKE_AUTO_APPLY	access=0x1	area=0x0	Property:0x11200403, status: 0, timestamp: 1617487708, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11200405	FUEL_LEVEL_LOW	access=0x1	area=0x0	Property:0x11200405, status: 0, timestamp: 1617487916, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x11200407	NIGHT_MODE	access=0x1	area=0x0	Property:0x11200407, status: 0, timestamp: 1617505000, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x1120040a	ABS_ACTIVE	access=0x1	area=0x0	Property:0x1120040a, status: 0, timestamp: 1617519000, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x1120040b	TRACTION_CONTROL_ACTIVE	access=0x1	area=0x0	Property:0x1120040b, status: 0, timestamp: 1617521166, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x11200604	FUEL_CONSUMPTION_UNITS_DISTANCE_OVER_VOLUME	access=0x3	area=0x0	Property:0x11200604, status: 0, timestamp: 1617488458, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11200b44	MIRROR_LOCK	access=0x3	area=0x0	Property:0x11200b44, status: 0, timestamp: 1617515291, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11200b45	MIRROR_FOLD	access=0x3	area=0x0	Property:0x11200b45, status: 0, timestamp: 1617515541, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11200f05	0x11200f05	access=0x1	area=0x0	Property:0x11200f05, status: 0, timestamp: 1617531625, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11200f42	EV_CHARGE_SWITCH	access=0x3	area=0x0	Property:0x11200f42, status: 0, timestamp: 1617482833, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x11400103	INFO_MODEL_YEAR	access=0x1	area=0x0	Property:0x11400103, status: 0, timestamp: 1617427250, zone: 0x0, floatValues: [], int32Values: [2020], int64Values: [], bytes: [], string:
+0x11400108	INFO_FUEL_DOOR_LOCATION	access=0x1	area=0x0	Property:0x11400108, status: 0, timestamp: 1617424208, zone: 0x0, floatValues: [], int32Values: [4], int64Values: [], bytes: [], string:
+0x11400109	INFO_EV_PORT_LOCATION	access=0x1	area=0x0	Property:0x11400109, status: 0, timestamp: 1617425041, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11400303	ENGINE_OIL_LEVEL	access=0x1	area=0x0	Property:0x11400303, status: 0, timestamp: 1617506708, zone: 0x0, floatValues: [], int32Values: [2], int64Values: [], bytes: [], string:
+0x11400400	GEAR_SELECTION	access=0x1	area=0x0	Property:0x11400400, status: 0, timestamp: 1617505583, zone: 0x0, floatValues: [], int32Values: [4], int64Values: [], bytes: [], string:
+0x11400401	CURRENT_GEAR	access=0x1	area=0x0	Property:0x11400401, status: 0, timestamp: 1617487250, zone: 0x0, floatValues: [], int32Values: [4], int64Values: [], bytes: [], string:
+0x11400408	TURN_SIGNAL_STATE	access=0x1	area=0x0	Property:0x11400408, status: 0, timestamp: 1617505833, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x11400409	IGNITION_STATE	access=0x1	area=0x0	Property:0x11400409, status: 0, timestamp: 1617506083, zone: 0x0, floatValues: [], int32Values: [4], int64Values: [], bytes: [], string:
+0x1140050d	HVAC_STEERING_WHEEL_HEAT	access=0x3	area=0x0	Property:0x1140050d, status: 0, timestamp: 1617494708, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x1140050e	HVAC_TEMPERATURE_DISPLAY_UNITS	access=0x3	area=0x0	Property:0x1140050e, status: 0, timestamp: 1617503833, zone: 0x0, floatValues: [], int32Values: [49], int64Values: [], bytes: [], string:
+0x11400600	DISTANCE_DISPLAY_UNITS	access=0x3	area=0x0	Property:0x11400600, status: 0, timestamp: 1617504666, zone: 0x0, floatValues: [], int32Values: [36], int64Values: [], bytes: [], string:
+0x11400601	FUEL_VOLUME_DISPLAY_UNITS	access=0x3	area=0x0	Property:0x11400601, status: 0, timestamp: 1617488208, zone: 0x0, floatValues: [], int32Values: [66], int64Values: [], bytes: [], string:
+0x11400602	TIRE_PRESSURE_DISPLAY_UNITS	access=0x3	area=0x0	Property:0x11400602, status: 0, timestamp: 1617486875, zone: 0x0, floatValues: [], int32Values: [113], int64Values: [], bytes: [], string:
+0x11400603	EV_BATTERY_DISPLAY_UNITS	access=0x3	area=0x0	Property:0x11400603, status: 0, timestamp: 1617429708, zone: 0x0, floatValues: [], int32Values: [101], int64Values: [], bytes: [], string:
+0x11400605	0x11400605	access=0x3	area=0x0	Property:0x11400605, status: 0, timestamp: 1617429375, zone: 0x0, floatValues: [], int32Values: [144], int64Values: [], bytes: [], string:
+0x11400a03	DISPLAY_BRIGHTNESS	access=0x3	area=0x0	Property:0x11400a03, status: 0, timestamp: 1617521875, zone: 0x0, floatValues: [], int32Values: [100], int64Values: [], bytes: [], string:
+0x11400e00	HEADLIGHTS_STATE	access=0x1	area=0x0	Property:0x11400e00, status: 0, timestamp: 1617522833, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11400e01	HIGH_BEAM_LIGHTS_STATE	access=0x1	area=0x0	Property:0x11400e01, status: 0, timestamp: 1617523083, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11400e03	HAZARD_LIGHTS_STATE	access=0x1	area=0x0	Property:0x11400e03, status: 0, timestamp: 1617524708, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11400e10	HEADLIGHTS_SWITCH	access=0x3	area=0x0	Property:0x11400e10, status: 0, timestamp: 1617526208, zone: 0x0, floatValues: [], int32Values: [256], int64Values: [], bytes: [], string:
+0x11400e11	HIGH_BEAM_LIGHTS_SWITCH	access=0x3	area=0x0	Property:0x11400e11, status: 0, timestamp: 1617526416, zone: 0x0, floatValues: [], int32Values: [256], int64Values: [], bytes: [], string:
+0x11400e13	HAZARD_LIGHTS_SWITCH	access=0x3	area=0x0	Property:0x11400e13, status: 0, timestamp: 1617527083, zone: 0x0, floatValues: [], int32Values: [256], int64Values: [], bytes: [], string:
+0x11400f01	CABIN_LIGHTS_STATE	access=0x1	area=0x0	Property:0x11400f01, status: 0, timestamp: 1617524916, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11400f02	CABIN_LIGHTS_SWITCH	access=0x3	area=0x0	Property:0x11400f02, status: 0, timestamp: 1617527291, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11400f34	CLUSTER_SWITCH_UI	access=0x1	area=0x0	Property:0x11400f34, status: 0, timestamp: 1617535625, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x11400f37	CLUSTER_REQUEST_DISPLAY	access=0x2	area=0x0	Can not get property value for property: 289410871 // 0x11400f37 in areaId: 0 // 0x0.
+0x11400f39	ELECTRONIC_TOLL_COLLECTION_CARD_TYPE	access=0x1	area=0x0	Property:0x11400f39, status: 0, timestamp: 1617531000, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x11400f3a	ELECTRONIC_TOLL_COLLECTION_CARD_STATUS	access=0x1	area=0x0	Property:0x11400f3a, status: 0, timestamp: 1617531250, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x11400f3b	FRONT_FOG_LIGHTS_STATE	access=0x1	area=0x0	Property:0x11400f3b, status: 0, timestamp: 1617523416, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11400f3c	FRONT_FOG_LIGHTS_SWITCH	access=0x3	area=0x0	Property:0x11400f3c, status: 0, timestamp: 1617526625, zone: 0x0, floatValues: [], int32Values: [256], int64Values: [], bytes: [], string:
+0x11400f3d	REAR_FOG_LIGHTS_STATE	access=0x1	area=0x0	Property:0x11400f3d, status: 0, timestamp: 1617524166, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11400f3e	REAR_FOG_LIGHTS_SWITCH	access=0x3	area=0x0	Property:0x11400f3e, status: 0, timestamp: 1617526875, zone: 0x0, floatValues: [], int32Values: [256], int64Values: [], bytes: [], string:
+0x11400f41	EV_CHARGE_STATE	access=0x1	area=0x0	Property:0x11400f41, status: 0, timestamp: 1617482583, zone: 0x0, floatValues: [], int32Values: [2], int64Values: [], bytes: [], string:
+0x11400f43	EV_CHARGE_TIME_REMAINING	access=0x1	area=0x0	Property:0x11400f43, status: 0, timestamp: 1617483041, zone: 0x0, floatValues: [], int32Values: [20], int64Values: [], bytes: [], string:
+0x11400f44	EV_REGENERATIVE_BRAKING_STATE	access=0x1	area=0x0	Property:0x11400f44, status: 0, timestamp: 1617483250, zone: 0x0, floatValues: [], int32Values: [2], int64Values: [], bytes: [], string:
+0x11400f45	TRAILER_PRESENT	access=0x1	area=0x0	Property:0x11400f45, status: 0, timestamp: 1617483458, zone: 0x0, floatValues: [], int32Values: [2], int64Values: [], bytes: [], string:
+0x11400f46	VEHICLE_CURB_WEIGHT	access=0x1	area=0x0	Property:0x11400f46, status: 0, timestamp: 1617484250, zone: 0x0, floatValues: [], int32Values: [2211], int64Values: [], bytes: [], string:
+0x11410105	INFO_FUEL_TYPE	access=0x1	area=0x0	Property:0x11410105, status: 0, timestamp: 1617421500, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x11410107	INFO_EV_CONNECTOR_TYPE	access=0x1	area=0x0	Property:0x11410107, status: 0, timestamp: 1617423583, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x1141010b	INFO_EXTERIOR_DIMENSIONS	access=0x1	area=0x0	Property:0x1141010b, status: 0, timestamp: 1617428125, zone: 0x0, floatValues: [], int32Values: [1776, 4950, 2008, 2140, 2984, 1665, 1667, 11800], int64Values: [], bytes: [], string:
+0x1141010c	INFO_MULTI_EV_PORT_LOCATIONS	access=0x1	area=0x0	Property:0x1141010c, status: 0, timestamp: 1617425333, zone: 0x0, floatValues: [], int32Values: [1, 4], int64Values: [], bytes: [], string:
+0x11410a00	AP_POWER_STATE_REQ	access=0x1	area=0x0	Property:0x11410a00, status: 0, timestamp: 13574493630, zone: 0x0, floatValues: [], int32Values: [0, 0], int64Values: [], bytes: [], string:
+0x11410a01	AP_POWER_STATE_REPORT	access=0x3	area=0x0	Property:0x11410a01, status: 0, timestamp: 13575175630, zone: 0x0, floatValues: [], int32Values: [6, 0], int64Values: [], bytes: [], string:
+0x11410a10	HW_KEY_INPUT	access=0x1	area=0x0	Property:0x11410a10, status: 0, timestamp: 1617488708, zone: 0x0, floatValues: [], int32Values: [0, 0, 0], int64Values: [], bytes: [], string:
+0x11410a20	0x11410a20	access=0x1	area=0x0	Property:0x11410a20, status: 0, timestamp: 1617489083, zone: 0x0, floatValues: [], int32Values: [0, 0, 0], int64Values: [], bytes: [], string:
+0x11410a30	0x11410a30	access=0x1	area=0x0	Property:0x11410a30, status: 0, timestamp: 1617489375, zone: 0x0, floatValues: [], int32Values: [0, 0, 0], int64Values: [], bytes: [], string:
+0x11410f10	0x11410f10	access=0x1	area=0x0	Property:0x11410f10, status: 0, timestamp: 1617528416, zone: 0x0, floatValues: [], int32Values: [0, 0], int64Values: [], bytes: [], string:
+0x11410f35	CLUSTER_DISPLAY_STATE	access=0x1	area=0x0	Property:0x11410f35, status: 0, timestamp: 1617536875, zone: 0x0, floatValues: [], int32Values: [0, -1, -1, -1, -1, -1, -1, -1, -1], int64Values: [], bytes: [], string:
+0x11500606	EPOCH_TIME	access=0x2	area=0x0	Can not get property value for property: 290457094 // 0x11500606 in areaId: 0 // 0x0.
+0x11500f31	WATCHDOG_ALIVE	access=0x2	area=0x0	Can not get property value for property: 290459441 // 0x11500f31 in areaId: 0 // 0x0.
+0x11500f33	VHAL_HEARTBEAT	access=0x1	area=0x0	Can not get property value for property: 290459443 // 0x11500f33 in areaId: 0 // 0x0.
+0x11510306	WHEEL_TICK	access=0x1	area=0x0	Property:0x11510306, status: 0, timestamp: 1617518583, zone: 0x0, floatValues: [], int32Values: [], int64Values: [0, 100000, 200000, 300000, 400000], bytes: [], string:
+0x11600104	INFO_FUEL_CAPACITY	access=0x1	area=0x0	Property:0x11600104, status: 0, timestamp: 1617418791, zone: 0x0, floatValues: [15000.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600106	INFO_EV_BATTERY_CAPACITY	access=0x1	area=0x0	Property:0x11600106, status: 0, timestamp: 1617422625, zone: 0x0, floatValues: [150000.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600204	PERF_ODOMETER	access=0x1	area=0x0	Property:0x11600204, status: 0, timestamp: 1617471750, zone: 0x0, floatValues: [0.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600207	PERF_VEHICLE_SPEED	access=0x1	area=0x0	Property:0x11600207, status: 0, timestamp: 127401984185, zone: 0x0, floatValues: [0.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600208	PERF_VEHICLE_SPEED_DISPLAY	access=0x1	area=0x0	Property:0x11600208, status: 0, timestamp: 1617428875, zone: 0x0, floatValues: [0.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600209	PERF_STEERING_ANGLE	access=0x1	area=0x0	Property:0x11600209, status: 0, timestamp: 1617472000, zone: 0x0, floatValues: [0.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600210	PERF_REAR_STEERING_ANGLE	access=0x1	area=0x0	Property:0x11600210, status: 0, timestamp: 1617472250, zone: 0x0, floatValues: [0.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600301	ENGINE_COOLANT_TEMP	access=0x1	area=0x0	Property:0x11600301, status: 0, timestamp: 1617506333, zone: 0x0, floatValues: [75.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600304	ENGINE_OIL_TEMP	access=0x1	area=0x0	Property:0x11600304, status: 0, timestamp: 1617508791, zone: 0x0, floatValues: [101.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600305	ENGINE_RPM	access=0x1	area=0x0	Property:0x11600305, status: 0, timestamp: 127402024851, zone: 0x0, floatValues: [0.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600307	FUEL_LEVEL	access=0x1	area=0x0	Property:0x11600307, status: 0, timestamp: 127402029518, zone: 0x0, floatValues: [15000.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600308	RANGE_REMAINING	access=0x3	area=0x0	Property:0x11600308, status: 0, timestamp: 127504521143, zone: 0x0, floatValues: [50000.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600309	EV_BATTERY_LEVEL	access=0x1	area=0x0	Property:0x11600309, status: 0, timestamp: 1617478000, zone: 0x0, floatValues: [150000.0], int32Values: [], int64Values: [], bytes: [], string:
+0x1160030c	EV_BATTERY_INSTANTANEOUS_CHARGE_RATE	access=0x1	area=0x0	Property:0x1160030c, status: 0, timestamp: 1617479625, zone: 0x0, floatValues: [0.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600703	ENV_OUTSIDE_TEMPERATURE	access=0x1	area=0x0	Property:0x11600703, status: 0, timestamp: 1617499875, zone: 0x0, floatValues: [25.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11600f3f	EV_CHARGE_CURRENT_DRAW_LIMIT	access=0x3	area=0x0	Property:0x11600f3f, status: 0, timestamp: 1617480291, zone: 0x0, floatValues: [12.5], int32Values: [], int64Values: [], bytes: [], string:
+0x11600f40	EV_CHARGE_PERCENT_LIMIT	access=0x3	area=0x0	Property:0x11600f40, status: 0, timestamp: 1617482333, zone: 0x0, floatValues: [40.0], int32Values: [], int64Values: [], bytes: [], string:
+0x11610515	HVAC_TEMPERATURE_VALUE_SUGGESTION	access=0x3	area=0x0	Property:0x11610515, status: 0, timestamp: 1617499458, zone: 0x0, floatValues: [66.2, 49.0, 19.0, 66.2], int32Values: [], int64Values: [], bytes: [], string:
+0x11700f38	CLUSTER_NAVIGATION_STATE	access=0x2	area=0x0	Can not get property value for property: 292556600 // 0x11700f38 in areaId: 0 // 0x0.
+0x11e00c00	VEHICLE_MAP_SERVICE	access=0x3	area=0x0	Can not get property value for property: 299895808 // 0x11e00c00 in areaId: 0 // 0x0.
+0x11e00d00	OBD2_LIVE_FRAME	access=0x1	area=0x0	Property:0x11e00d00, status: 0, timestamp: 1617559750, zone: 0x0, floatValues: [0.153, 0.0, -0.16, -0.16, -0.16, -0.16, 0.0, 7.5, 1250.0, 40.0, 2.5, 0.0, 19.75, 0.265, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.824, -0.373, 190.0, 0.0, 0.0, 0.0, 0.0, 0.0, 3.0, 0.306, 0.0, 0.188, 0.094, 0.0, 0.024, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], int32Values: [2, 0, 0, 69649, 35, 4, 1, 500, 0, 51, 365, 30, 12, 18, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], int64Values: [], bytes: [-1, 63, 33, 0, -67, 55, 0, 0, 0, 28, 108, 1, 0], string:
+0x11e00d01	OBD2_FREEZE_FRAME	access=0x1	area=0x0	Can not get property value for property: 299896065 // 0x11e00d01 in areaId: 0 // 0x0.
+0x11e00d02	OBD2_FREEZE_FRAME_INFO	access=0x1	area=0x0	Property:0x11e00d02, status: 0, timestamp: 127735007310, zone: 0x0, floatValues: [], int32Values: [], int64Values: [1617565291, 1617565125, 1617564250], bytes: [], string:
+0x11e00d03	OBD2_FREEZE_FRAME_CLEAR	access=0x2	area=0x0	Can not get property value for property: 299896067 // 0x11e00d03 in areaId: 0 // 0x0.
+0x11e00f07	INITIAL_USER_INFO	access=0x3	area=0x0	Can not get property value for property: 299896583 // 0x11e00f07 in areaId: 0 // 0x0.
+0x11e00f08	SWITCH_USER	access=0x3	area=0x0	Can not get property value for property: 299896584 // 0x11e00f08 in areaId: 0 // 0x0.
+0x11e00f09	CREATE_USER	access=0x3	area=0x0	Can not get property value for property: 299896585 // 0x11e00f09 in areaId: 0 // 0x0.
+0x11e00f0a	REMOVE_USER	access=0x3	area=0x0	Can not get property value for property: 299896586 // 0x11e00f0a in areaId: 0 // 0x0.
+0x11e00f0b	USER_IDENTIFICATION_ASSOCIATION	access=0x3	area=0x0	Can not get property value for property: 299896587 // 0x11e00f0b in areaId: 0 // 0x0.
+0x11e00f32	WATCHDOG_TERMINATED_PROCESS	access=0x2	area=0x0	Can not get property value for property: 299896626 // 0x11e00f32 in areaId: 0 // 0x0.
+0x11e00f36	CLUSTER_REPORT_STATE	access=0x2	area=0x0	Can not get property value for property: 299896630 // 0x11e00f36 in areaId: 0 // 0x0.
+0x13200504	HVAC_DEFROSTER	access=0x3	area=0x1	Property:0x13200504, status: 0, timestamp: 1617490333, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x13200514	HVAC_ELECTRIC_DEFROSTER_ON	access=0x3	area=0x1	Property:0x13200514, status: 0, timestamp: 1617490833, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x13200bc4	WINDOW_LOCK	access=0x3	area=0x540	Property:0x13200bc4, status: 0, timestamp: 1617515791, zone: 0x540, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x13400bc0	WINDOW_POS	access=0x3	area=0x10	Property:0x13400bc0, status: 0, timestamp: 1617516208, zone: 0x10, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x13400bc1	WINDOW_MOVE	access=0x3	area=0x10	Property:0x13400bc1, status: 0, timestamp: 1617517291, zone: 0x10, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x1440050c	HVAC_SIDE_MIRROR_HEAT	access=0x3	area=0x3	Property:0x1440050c, status: 0, timestamp: 1617495958, zone: 0x3, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x14400b40	MIRROR_Z_POS	access=0x3	area=0x1	Property:0x14400b40, status: 0, timestamp: 1617512666, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x14400b41	MIRROR_Z_MOVE	access=0x3	area=0x1	Property:0x14400b41, status: 0, timestamp: 1617513333, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x14400b42	MIRROR_Y_POS	access=0x3	area=0x1	Property:0x14400b42, status: 0, timestamp: 1617514000, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x14400b43	MIRROR_Y_MOVE	access=0x3	area=0x1	Property:0x14400b43, status: 0, timestamp: 1617514666, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15200505	HVAC_AC_ON	access=0x3	area=0x75	Property:0x15200505, status: 0, timestamp: 1617492333, zone: 0x75, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x15200506	HVAC_MAX_AC_ON	access=0x3	area=0x75	Property:0x15200506, status: 0, timestamp: 1617492625, zone: 0x75, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15200507	HVAC_MAX_DEFROST_ON	access=0x3	area=0x5	Property:0x15200507, status: 0, timestamp: 1617491291, zone: 0x5, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15200508	HVAC_RECIRC_ON	access=0x3	area=0x75	Property:0x15200508, status: 0, timestamp: 1617491750, zone: 0x75, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x15200509	HVAC_DUAL_ON	access=0x3	area=0x75	Property:0x15200509, status: 0, timestamp: 1617493166, zone: 0x75, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x1520050a	HVAC_AUTO_ON	access=0x3	area=0x75	Property:0x1520050a, status: 0, timestamp: 1617492916, zone: 0x75, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x15200510	HVAC_POWER_ON	access=0x3	area=0x75	Property:0x15200510, status: 0, timestamp: 1617489958, zone: 0x75, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x15200512	HVAC_AUTO_RECIRC_ON	access=0x3	area=0x75	Property:0x15200512, status: 0, timestamp: 1617492041, zone: 0x75, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15200b82	SEAT_BELT_BUCKLED	access=0x3	area=0x1	Property:0x15200b82, status: 0, timestamp: 1617432458, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x1540010a	INFO_DRIVER_SEAT	access=0x1	area=0x0	Property:0x1540010a, status: 0, timestamp: 1617471500, zone: 0x0, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x15400500	HVAC_FAN_SPEED	access=0x3	area=0x75	Property:0x15400500, status: 0, timestamp: 45329971395, zone: 0x75, floatValues: [], int32Values: [3], int64Values: [], bytes: [], string:
+0x15400501	HVAC_FAN_DIRECTION	access=0x3	area=0x75	Property:0x15400501, status: 0, timestamp: 1617493666, zone: 0x75, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x1540050b	HVAC_SEAT_TEMPERATURE	access=0x3	area=0x1	Property:0x1540050b, status: 0, timestamp: 1617495000, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x1540050f	HVAC_ACTUAL_FAN_SPEED_RPM	access=0x1	area=0x75	Property:0x1540050f, status: 0, timestamp: 1617489625, zone: 0x75, floatValues: [], int32Values: [50], int64Values: [], bytes: [], string:
+0x15400513	HVAC_SEAT_VENTILATION	access=0x3	area=0x1	Property:0x15400513, status: 0, timestamp: 1617494291, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b80	SEAT_MEMORY_SELECT	access=0x2	area=0x1	Can not get property value for property: 356518784 // 0x15400b80 in areaId: 1 // 0x1.
+0x15400b81	SEAT_MEMORY_SET	access=0x2	area=0x1	Can not get property value for property: 356518785 // 0x15400b81 in areaId: 1 // 0x1.
+0x15400b83	SEAT_BELT_HEIGHT_POS	access=0x3	area=0x1	Property:0x15400b83, status: 0, timestamp: 1617434166, zone: 0x1, floatValues: [], int32Values: [10], int64Values: [], bytes: [], string:
+0x15400b84	SEAT_BELT_HEIGHT_MOVE	access=0x3	area=0x1	Property:0x15400b84, status: 0, timestamp: 1617435416, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b85	SEAT_FORE_AFT_POS	access=0x3	area=0x1	Property:0x15400b85, status: 0, timestamp: 1617436666, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b86	SEAT_FORE_AFT_MOVE	access=0x3	area=0x1	Property:0x15400b86, status: 0, timestamp: 1617437750, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b87	SEAT_BACKREST_ANGLE_1_POS	access=0x3	area=0x1	Property:0x15400b87, status: 0, timestamp: 1617445416, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b88	SEAT_BACKREST_ANGLE_1_MOVE	access=0x3	area=0x1	Property:0x15400b88, status: 0, timestamp: 1617446916, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b89	SEAT_BACKREST_ANGLE_2_POS	access=0x3	area=0x1	Property:0x15400b89, status: 0, timestamp: 1617448166, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b8a	SEAT_BACKREST_ANGLE_2_MOVE	access=0x3	area=0x1	Property:0x15400b8a, status: 0, timestamp: 1617449333, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b8b	SEAT_HEIGHT_POS	access=0x3	area=0x1	Property:0x15400b8b, status: 0, timestamp: 1617450375, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b8c	SEAT_HEIGHT_MOVE	access=0x3	area=0x1	Property:0x15400b8c, status: 0, timestamp: 1617451875, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b8d	SEAT_DEPTH_POS	access=0x3	area=0x1	Property:0x15400b8d, status: 0, timestamp: 1617453208, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b8e	SEAT_DEPTH_MOVE	access=0x3	area=0x1	Property:0x15400b8e, status: 0, timestamp: 1617454166, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b8f	SEAT_TILT_POS	access=0x3	area=0x1	Property:0x15400b8f, status: 0, timestamp: 1617455208, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b90	SEAT_TILT_MOVE	access=0x3	area=0x1	Property:0x15400b90, status: 0, timestamp: 1617456166, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b91	SEAT_LUMBAR_FORE_AFT_POS	access=0x3	area=0x1	Property:0x15400b91, status: 0, timestamp: 1617457125, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b92	SEAT_LUMBAR_FORE_AFT_MOVE	access=0x3	area=0x1	Property:0x15400b92, status: 0, timestamp: 1617458583, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b93	SEAT_LUMBAR_SIDE_SUPPORT_POS	access=0x3	area=0x1	Property:0x15400b93, status: 0, timestamp: 1617459916, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b94	SEAT_LUMBAR_SIDE_SUPPORT_MOVE	access=0x3	area=0x1	Property:0x15400b94, status: 0, timestamp: 1617463625, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b96	SEAT_HEADREST_HEIGHT_MOVE	access=0x3	area=0x1	Property:0x15400b96, status: 0, timestamp: 1617464791, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b97	SEAT_HEADREST_ANGLE_POS	access=0x3	area=0x1	Property:0x15400b97, status: 0, timestamp: 1617466041, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b98	SEAT_HEADREST_ANGLE_MOVE	access=0x3	area=0x1	Property:0x15400b98, status: 0, timestamp: 1617467666, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b99	SEAT_HEADREST_FORE_AFT_POS	access=0x3	area=0x1	Property:0x15400b99, status: 0, timestamp: 1617468666, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400b9a	SEAT_HEADREST_FORE_AFT_MOVE	access=0x3	area=0x1	Property:0x15400b9a, status: 0, timestamp: 1617469708, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x15400bb0	SEAT_OCCUPANCY	access=0x1	area=0x1	Property:0x15400bb0, status: 0, timestamp: 1617470833, zone: 0x1, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x15400f03	READING_LIGHTS_STATE	access=0x1	area=0x1	Property:0x15400f03, status: 0, timestamp: 1617525291, zone: 0x1, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x15400f04	READING_LIGHTS_SWITCH	access=0x3	area=0x1	Property:0x15400f04, status: 0, timestamp: 1617527541, zone: 0x1, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x15410511	HVAC_FAN_DIRECTION_AVAILABLE	access=0x1	area=0x75	Property:0x15410511, status: 0, timestamp: 1617493875, zone: 0x75, floatValues: [], int32Values: [1, 2, 3, 4, 5, 6, 7], int64Values: [], bytes: [], string:
+0x15600502	HVAC_TEMPERATURE_CURRENT	access=0x1	area=0x31	Property:0x15600502, status: 0, timestamp: 1617496416, zone: 0x31, floatValues: [17.3], int32Values: [], int64Values: [], bytes: [], string:
+0x15600503	HVAC_TEMPERATURE_SET	access=0x3	area=0x31	Property:0x15600503, status: 0, timestamp: 91974939709, zone: 0x31, floatValues: [20.0], int32Values: [], int64Values: [], bytes: [], string:
+0x16200b02	DOOR_LOCK	access=0x3	area=0x1	Property:0x16200b02, status: 0, timestamp: 1617509833, zone: 0x1, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x16400b00	DOOR_POS	access=0x3	area=0x1	Property:0x16400b00, status: 0, timestamp: 1617510875, zone: 0x1, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x17600309	TIRE_PRESSURE	access=0x1	area=0x1	Property:0x17600309, status: 0, timestamp: 128000302476, zone: 0x1, floatValues: [200.0], int32Values: [], int64Values: [], bytes: [], string:
+0x1760030a	CRITICALLY_LOW_TIRE_PRESSURE	access=0x1	area=0x1	Property:0x1760030a, status: 0, timestamp: 1617485958, zone: 0x1, floatValues: [137.0], int32Values: [], int64Values: [], bytes: [], string:
+0x21100104	0x21100104	access=0x3	area=0x0	Property:0x21100104, status: 0, timestamp: 1617530750, zone: 0x0, floatValues: [], int32Values: [], int64Values: [], bytes: [], string: Vendor String Property
+0x21102a11	0x21102a11	access=0x3	area=0x0	Property:0x21102a11, status: 0, timestamp: 1617538333, zone: 0x0, floatValues: [], int32Values: [], int64Values: [], bytes: [], string: Test
+0x21202a11	0x21202a11	access=0x3	area=0x0	Property:0x21202a11, status: 0, timestamp: 1617538083, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x21400f34	0x21400f34	access=0x2	area=0x0	Can not get property value for property: 557846324 // 0x21400f34 in areaId: 0 // 0x0.
+0x21400f37	0x21400f37	access=0x1	area=0x0	Property:0x21400f37, status: 0, timestamp: 14040697255, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x21402a11	0x21402a11	access=0x3	area=0x0	Property:0x21402a11, status: 0, timestamp: 1617537583, zone: 0x0, floatValues: [], int32Values: [0], int64Values: [], bytes: [], string:
+0x21410f35	0x21410f35	access=0x2	area=0x0	Can not get property value for property: 557911861 // 0x21410f35 in areaId: 0 // 0x0.
+0x21602a11	0x21602a11	access=0x3	area=0x0	Property:0x21602a11, status: 0, timestamp: 1617537833, zone: 0x0, floatValues: [0.0], int32Values: [], int64Values: [], bytes: [], string:
+0x21700f38	0x21700f38	access=0x1	area=0x0	Can not get property value for property: 560992056 // 0x21700f38 in areaId: 0 // 0x0.
+0x21702a12	0x21702a12	access=0x3	area=0x0	Can not get property value for property: 560998930 // 0x21702a12 in areaId: 0 // 0x0.
+0x21e00f36	0x21e00f36	access=0x1	area=0x0	Property:0x21e00f36, status: 0, timestamp: 14532802714, zone: 0x0, floatValues: [], int32Values: [0, 0, 0, 400, 500, 0, 0, 0, 0, 0, -1], int64Values: [], bytes: [1, 0, 1, 1], string:
+0x21e01111	0x21e01111	access=0x3	area=0x0	Property:0x21e01111, status: 0, timestamp: 1617509041, zone: 0x0, floatValues: [4.5], int32Values: [1, 2, 3], int64Values: [], bytes: [], string: MIXED property
+0x23400103	0x23400103	access=0x3	area=0x1	Property:0x23400103, status: 0, timestamp: 1617530125, zone: 0x1, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:
+0x25600102	0x25600102	access=0x3	area=0x31	Property:0x25600102, status: 0, timestamp: 1617529666, zone: 0x31, floatValues: [1.0], int32Values: [], int64Values: [], bytes: [], string:
+0x26200101	0x26200101	access=0x3	area=0x1	Property:0x26200101, status: 0, timestamp: 1617528833, zone: 0x1, floatValues: [], int32Values: [1], int64Values: [], bytes: [], string:

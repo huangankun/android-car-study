@@ -60,7 +60,6 @@
 │   │   │   └── AndroidManifest.xml
 │   │   ├── raw/
 │   │   │   └── app-logcat.txt
-│   │   ├── android.car.jar
 │   │   └── build.sh
 │   ├── w3d1-property-matrix/
 │   │   ├── raw/
@@ -192,7 +191,7 @@
 
 | # | 标题 | 状态 | 公开链接 |
 |---|---|---|---|
-| 01 | Shizuku 源码解读：不用 Root，如何让 App 调用系统级 API？ | 定稿待发 | 待回填 |
+| 01 | 不用 Root，让普通 App 调系统 API：Shizuku 源码拆解 | 已发布（公众号 · 老黄上车） | [微信阅读](https://mp.weixin.qq.com/s/jpuwLI-1l3mjvZwxZpO50w) |
 | 02 | 一个车控属性从 HAL 到 App 的旅程 | 定稿待发 | 待回填 |
 
 ## 环境要求
@@ -216,6 +215,7 @@
 - 2026-11-19：W2D7 两周检查点复盘（补做）+ 排期口径改为「按阶段目标、不锁报到日」；CarLauncher 整条线降级
 - 2026-11-22：W2D7 复盘去掉「3 道自测题」模板，改为三个待拍板；排期二次校准（A 段 11-22 当天收，W3 从 11-24 起，让开 11-23/11-25 两个求职关键日）
 - 2026-11-27：W3D1 属性行为矩阵（16 行 × 归因到层，含真 App 权限探针 APK）；源码对齐 android-13.0.0_r83；W2D7 复盘收口，首发渠道定为公众号
+- 2026-11-30：文章 01 首次对外发布（公众号「老黄上车」）→ https://mp.weixin.qq.com/s/jpuwLI-1l3mjvZwxZpO50w
 
 ## License
 
